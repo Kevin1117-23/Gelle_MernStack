@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "name": "Kevin Gelle",
+    "studentNumber": "202403343",
+    "course": "Information Technology",
+    "year": 3,
+    "email": "kevinrei.gelle@cvsu.edu.ph",
+    "age": 20
+  },
+  {
+    "id": 2,
+    "name": "Jesreel Dominic",
+    "studentNumber": "202400437",
+    "course": "Information Technology",
+    "year": 3,
+    "email": "jesreelcyrus.domanais@cvsu.edu.ph",
+    "age": 19
+  },
+  {
+    "id": 3,
+    "name": "Rolando Jr. Anacta",
+    "studentNumber": "202400752",
+    "course": "Software Engineering",
+    "year": 3,
+    "email": "rolando.anacta@cvsu.edu.ph",
+    "age": 20
+  }
+]
